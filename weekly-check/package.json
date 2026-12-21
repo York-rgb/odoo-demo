@@ -1,0 +1,8 @@
+{
+  "name": "weekly-device-check",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "ring-client-api": "^14.0.0"
+  }
+}
